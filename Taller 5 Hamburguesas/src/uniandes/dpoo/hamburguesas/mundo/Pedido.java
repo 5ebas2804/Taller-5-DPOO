@@ -157,7 +157,6 @@ public class Pedido
     public void guardarFactura( File archivo ) throws FileNotFoundException
     {
         String factura = generarTextoFactura( );
-
         PrintWriter out;
         out = new PrintWriter( archivo );
         out.print( factura );
